@@ -1,5 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { useState, useMemo } from "react";
+import { useEffect, useMemo, useState } from "react";
 import { motion } from "framer-motion";
 import { Search, Filter } from "lucide-react";
 import { useQuery } from "@tanstack/react-query";
@@ -19,30 +19,41 @@ interface Dish {
 }
 
 function Explorer() {
+  const [qDraft, setQDraft] = useState("");
   const [q, setQ] = useState("");
   const [region, setRegion] = useState("All");
   const [category, setCategory] = useState("All");
   const [dietary, setDietary] = useState("All");
 
   const { data: dishes = [], isLoading } = useQuery({
-    queryKey: ["dishes"],
+    queryKey: ["dishes", q, region, category, dietary],
+    placeholderData: (prev) => prev,
     queryFn: async () => {
-      const { data, error } = await supabase.from("dishes").select("*").order("name");
+      const query = q.trim();
+      let qb = supabase.from("dishes").select("*").order("name").limit(200);
+      if (query) {
+        const safe = query.replaceAll(",", " ").replaceAll("(", " ").replaceAll(")", " ");
+        qb = qb.or(`name.ilike.%${safe}%,region.ilike.%${safe}%`);
+      }
+      if (region !== "All") qb = qb.eq("region", region);
+      if (category !== "All") qb = qb.eq("category", category);
+      if (dietary !== "All") qb = qb.eq("dietary", dietary);
+      const { data, error } = await qb;
       if (error) throw error;
       return data as Dish[];
     },
   });
 
+  useEffect(() => {
+    const t = setTimeout(() => setQ(qDraft), 250);
+    return () => clearTimeout(t);
+  }, [qDraft]);
+
   const regions = useMemo(() => ["All", ...Array.from(new Set(dishes.map(d => d.region)))], [dishes]);
   const categories = useMemo(() => ["All", ...Array.from(new Set(dishes.map(d => d.category)))], [dishes]);
   const dietaries = ["All", "Vegan", "Vegetarian", "Non-Vegetarian"];
 
-  const filtered = dishes.filter(d =>
-    (q === "" || d.name.toLowerCase().includes(q.toLowerCase()) || d.region.toLowerCase().includes(q.toLowerCase())) &&
-    (region === "All" || d.region === region) &&
-    (category === "All" || d.category === category) &&
-    (dietary === "All" || d.dietary === dietary)
-  );
+  const filtered = dishes;
 
   return (
     <div className="mx-auto max-w-7xl px-4 md:px-8 py-8 md:py-12">
@@ -57,7 +68,7 @@ function Explorer() {
       <div className="mt-6 rounded-3xl glass-strong neon-card p-4 md:p-5 space-y-4 shadow-soft">
         <div className="relative">
           <Search className="absolute left-4 top-1/2 -translate-y-1/2 h-4 w-4 text-muted-foreground" />
-          <Input value={q} onChange={e => setQ(e.target.value)} placeholder="Search dishes, regions…"
+          <Input value={qDraft} onChange={e => setQDraft(e.target.value)} placeholder="Search dishes, regions…"
             className="pl-11 rounded-full bg-background/70 border-0 h-12" />
         </div>
 

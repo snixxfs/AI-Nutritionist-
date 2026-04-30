@@ -10,7 +10,7 @@ import { Sheet, SheetContent, SheetHeader, SheetTitle, SheetTrigger } from "@/co
 import { toast } from "sonner";
 import { GoogleGenerativeAI } from "@google/generative-ai";
 
-const GEMINI_API_KEY = "AIzaSyBh2rmooEzYjSHUdg_qIiKM4wq8dE3YBDc";
+const GEMINI_API_KEY = "AIzaSyBYVRRQBhywNEOSzlp6hiN5HPXhcpzJb5E";
 const GEMINI_MODELS = ["gemini-2.5-flash", "gemini-2.0-flash", "gemini-1.5-flash"] as const;
 
 function sleep(ms: number) {

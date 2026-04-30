@@ -2,8 +2,6 @@ import { createFileRoute, Link, useNavigate } from "@tanstack/react-router";
 import { motion } from "framer-motion";
 import { Camera, Sparkles, Calendar, MessageCircle, ChefHat, ArrowRight, Flame, Leaf, Heart } from "lucide-react";
 import { useAuth } from "@/lib/auth";
-import { useQuery } from "@tanstack/react-query";
-import { supabase } from "@/integrations/supabase/client";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -25,15 +23,6 @@ const features = [
 function Index() {
   const { user } = useAuth();
   const navigate = useNavigate();
-  const stats = useQuery({
-    queryKey: ["home-dish-stats"],
-    queryFn: async () => {
-      const { data, error } = await supabase.from("dishes").select("region");
-      if (error) throw error;
-      const regions = new Set((data ?? []).map(r => r.region).filter(Boolean));
-      return { dishCount: (data ?? []).length, regionCount: regions.size };
-    },
-  });
 
   return (
     <div className="mx-auto max-w-7xl px-4 md:px-8">
@@ -63,9 +52,9 @@ function Index() {
             </div>
 
             <div className="mt-10 flex gap-6 text-sm">
-              <Stat icon={Flame} value={stats.data ? `${stats.data.dishCount.toLocaleString()}+` : "—"} label="dishes indexed" />
-              <Stat icon={Leaf} value={stats.data ? `${stats.data.regionCount}` : "—"} label="regions mapped" />
-              <Stat icon={Heart} value="Live" label="AI estimates" />
+              <Stat icon={Flame} value="Instant" label="nutrition read" />
+              <Stat icon={Leaf} value="Pan‑India" label="dish coverage" />
+              <Stat icon={Heart} value="Personal" label="meal plans" />
             </div>
           </motion.div>
 
