@@ -1,0 +1,239 @@
+{
+  "%23tanstack-start-plugin-adapters": {
+    "file": "assets/__23tanstack-start-plugin-adapters-Cwee5PKy.js",
+    "name": "__23tanstack-start-plugin-adapters",
+    "src": "%23tanstack-start-plugin-adapters",
+    "isDynamicEntry": true
+  },
+  "C:/Users/ayush/Downloads/SUDDU NUTRU (1)/SUDDU NUTRU/src/styles.css": {
+    "file": "assets/styles-BbzsgvY_.css",
+    "src": "C:/Users/ayush/Downloads/SUDDU NUTRU (1)/SUDDU NUTRU/src/styles.css"
+  },
+  "_arrow-right-BxJcGE8k.js": {
+    "file": "assets/arrow-right-BxJcGE8k.js",
+    "name": "arrow-right",
+    "imports": [
+      "_router-VTFSZxCk.js"
+    ]
+  },
+  "_camera-D2qKU7H8.js": {
+    "file": "assets/camera-D2qKU7H8.js",
+    "name": "camera",
+    "imports": [
+      "_router-VTFSZxCk.js"
+    ]
+  },
+  "_index-D_M7pWdR.js": {
+    "file": "assets/index-D_M7pWdR.js",
+    "name": "index",
+    "imports": [
+      "_worker-entry-BsFGzuUV.js",
+      "_proxy-CUGNCDoG.js"
+    ]
+  },
+  "_index-dRu1u4dR.js": {
+    "file": "assets/index-dRu1u4dR.js",
+    "name": "index",
+    "imports": [
+      "_router-VTFSZxCk.js",
+      "_worker-entry-BsFGzuUV.js"
+    ]
+  },
+  "_input-kh3xJVkz.js": {
+    "file": "assets/input-kh3xJVkz.js",
+    "name": "input",
+    "imports": [
+      "_worker-entry-BsFGzuUV.js",
+      "_router-VTFSZxCk.js"
+    ]
+  },
+  "_label-8dYJ7Nqu.js": {
+    "file": "assets/label-8dYJ7Nqu.js",
+    "name": "label",
+    "imports": [
+      "_worker-entry-BsFGzuUV.js",
+      "_router-VTFSZxCk.js"
+    ]
+  },
+  "_loader-circle-GluVwmek.js": {
+    "file": "assets/loader-circle-GluVwmek.js",
+    "name": "loader-circle",
+    "imports": [
+      "_router-VTFSZxCk.js"
+    ]
+  },
+  "_proxy-CUGNCDoG.js": {
+    "file": "assets/proxy-CUGNCDoG.js",
+    "name": "proxy",
+    "imports": [
+      "_worker-entry-BsFGzuUV.js"
+    ]
+  },
+  "_router-VTFSZxCk.js": {
+    "file": "assets/router-VTFSZxCk.js",
+    "name": "router",
+    "isDynamicEntry": true,
+    "imports": [
+      "_worker-entry-BsFGzuUV.js"
+    ],
+    "dynamicImports": [
+      "src/routes/scan.tsx?tsr-split=component",
+      "src/routes/planner.tsx?tsr-split=component",
+      "src/routes/explorer.tsx?tsr-split=component",
+      "src/routes/chat.tsx?tsr-split=component",
+      "src/routes/auth.tsx?tsr-split=component",
+      "src/routes/index.tsx?tsr-split=component"
+    ],
+    "assets": [
+      "assets/styles-BbzsgvY_.css"
+    ]
+  },
+  "_sparkles-DutanMea.js": {
+    "file": "assets/sparkles-DutanMea.js",
+    "name": "sparkles",
+    "imports": [
+      "_router-VTFSZxCk.js"
+    ]
+  },
+  "_tabs-DkOf0uGo.js": {
+    "file": "assets/tabs-DkOf0uGo.js",
+    "name": "tabs",
+    "imports": [
+      "_worker-entry-BsFGzuUV.js",
+      "_index-dRu1u4dR.js",
+      "_router-VTFSZxCk.js"
+    ]
+  },
+  "_useMutation-B1dv6VP9.js": {
+    "file": "assets/useMutation-B1dv6VP9.js",
+    "name": "useMutation",
+    "imports": [
+      "_worker-entry-BsFGzuUV.js",
+      "_router-VTFSZxCk.js"
+    ]
+  },
+  "_worker-entry-BsFGzuUV.js": {
+    "file": "assets/worker-entry-BsFGzuUV.js",
+    "name": "worker-entry",
+    "dynamicImports": [
+      "tanstack-start-manifest:v",
+      "_router-VTFSZxCk.js",
+      "node_modules/@tanstack/react-start/dist/plugin/default-entry/start.ts",
+      "%23tanstack-start-plugin-adapters"
+    ]
+  },
+  "node_modules/@tanstack/react-start/dist/plugin/default-entry/start.ts": {
+    "file": "assets/start-HYkvq4Ni.js",
+    "name": "start",
+    "src": "node_modules/@tanstack/react-start/dist/plugin/default-entry/start.ts",
+    "isDynamicEntry": true
+  },
+  "src/routes/auth.tsx?tsr-split=component": {
+    "file": "assets/auth-Boqw4pW5.js",
+    "name": "auth",
+    "src": "src/routes/auth.tsx?tsr-split=component",
+    "isDynamicEntry": true,
+    "imports": [
+      "_worker-entry-BsFGzuUV.js",
+      "_router-VTFSZxCk.js",
+      "_input-kh3xJVkz.js",
+      "_label-8dYJ7Nqu.js",
+      "_proxy-CUGNCDoG.js",
+      "_loader-circle-GluVwmek.js"
+    ]
+  },
+  "src/routes/chat.tsx?tsr-split=component": {
+    "file": "assets/chat-jo_4WC-n.js",
+    "name": "chat",
+    "src": "src/routes/chat.tsx?tsr-split=component",
+    "isDynamicEntry": true,
+    "imports": [
+      "_worker-entry-BsFGzuUV.js",
+      "_router-VTFSZxCk.js",
+      "_sparkles-DutanMea.js",
+      "_index-D_M7pWdR.js",
+      "_proxy-CUGNCDoG.js",
+      "_loader-circle-GluVwmek.js"
+    ]
+  },
+  "src/routes/explorer.tsx?tsr-split=component": {
+    "file": "assets/explorer-Du0bcCMo.js",
+    "name": "explorer",
+    "src": "src/routes/explorer.tsx?tsr-split=component",
+    "isDynamicEntry": true,
+    "imports": [
+      "_worker-entry-BsFGzuUV.js",
+      "_index-dRu1u4dR.js",
+      "_router-VTFSZxCk.js",
+      "_input-kh3xJVkz.js",
+      "_tabs-DkOf0uGo.js",
+      "_proxy-CUGNCDoG.js"
+    ]
+  },
+  "src/routes/index.tsx?tsr-split=component": {
+    "file": "assets/index-CdifcjAg.js",
+    "name": "index",
+    "src": "src/routes/index.tsx?tsr-split=component",
+    "isDynamicEntry": true,
+    "imports": [
+      "_worker-entry-BsFGzuUV.js",
+      "_router-VTFSZxCk.js",
+      "_proxy-CUGNCDoG.js",
+      "_sparkles-DutanMea.js",
+      "_camera-D2qKU7H8.js",
+      "_arrow-right-BxJcGE8k.js"
+    ]
+  },
+  "src/routes/planner.tsx?tsr-split=component": {
+    "file": "assets/planner-DwcbeV0I.js",
+    "name": "planner",
+    "src": "src/routes/planner.tsx?tsr-split=component",
+    "isDynamicEntry": true,
+    "imports": [
+      "_worker-entry-BsFGzuUV.js",
+      "_router-VTFSZxCk.js",
+      "_index-dRu1u4dR.js",
+      "_useMutation-B1dv6VP9.js",
+      "_input-kh3xJVkz.js",
+      "_label-8dYJ7Nqu.js",
+      "_tabs-DkOf0uGo.js",
+      "_proxy-CUGNCDoG.js",
+      "_arrow-right-BxJcGE8k.js",
+      "_loader-circle-GluVwmek.js",
+      "_sparkles-DutanMea.js",
+      "_index-D_M7pWdR.js"
+    ]
+  },
+  "src/routes/scan.tsx?tsr-split=component": {
+    "file": "assets/scan-D2D59QOP.js",
+    "name": "scan",
+    "src": "src/routes/scan.tsx?tsr-split=component",
+    "isDynamicEntry": true,
+    "imports": [
+      "_worker-entry-BsFGzuUV.js",
+      "_router-VTFSZxCk.js",
+      "_index-dRu1u4dR.js",
+      "_useMutation-B1dv6VP9.js",
+      "_index-D_M7pWdR.js",
+      "_proxy-CUGNCDoG.js",
+      "_camera-D2qKU7H8.js",
+      "_loader-circle-GluVwmek.js",
+      "_sparkles-DutanMea.js"
+    ]
+  },
+  "tanstack-start-manifest:v": {
+    "file": "assets/_tanstack-start-manifest_v-BTHtHeEl.js",
+    "name": "_tanstack-start-manifest_v",
+    "src": "tanstack-start-manifest:v",
+    "isDynamicEntry": true
+  },
+  "virtual:cloudflare/worker-entry": {
+    "file": "index.js",
+    "name": "index",
+    "src": "virtual:cloudflare/worker-entry",
+    "isEntry": true,
+    "imports": [
+      "_worker-entry-BsFGzuUV.js"
+    ]
+  }
+}
